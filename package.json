@@ -6,6 +6,14 @@
   "keywords": [
     "Weather"
   ],
+  "homepage": "https://github.com/xDravynx/weather-app#readme",
+  "bugs": {
+    "url": "https://github.com/xDravynx/weather-app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xDravynx/weather-app.git"
+  },
   "author": "xDravynx",
   "type": "module",
   "main": "eslint.config.js",
